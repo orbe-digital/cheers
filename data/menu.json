@@ -346,8 +346,9 @@
             },
             {
               "name": "Strogonoff de Frango",
-              "price": "22,90",
-              "desc": "Iscas de filé de frango salteadas com cogumelos champignon ao creme flambado com conhaque, acompanhado de arroz branco e batata palha."
+              "price": "19,90",
+              "desc": "Iscas de filé de frango salteadas com cogumelos champignon ao creme flambado com conhaque, acompanhado de arroz branco e batata palha.",
+              "tag": "PROMO"
             },
             {
               "name": "Frango Grelhado",
