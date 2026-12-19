@@ -1669,7 +1669,12 @@
     {
       "blocks": [
         {
-          "items": []
+          "items": [
+            {
+              "name": "Casal Garcia Rose",
+              "price": "109,90"
+            }
+          ]
         }
       ],
       "title": "Vinhos",
