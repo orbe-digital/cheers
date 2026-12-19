@@ -1705,6 +1705,14 @@
             {
               "name": "Ceremony Tawny  (DOSE)",
               "price": "19,90"
+            },
+            {
+              "price": "89,90",
+              "name": "Tarapaca Merlot"
+            },
+            {
+              "name": "Tarapaca Cabernet Suavignon",
+              "price": "129,90"
             }
           ]
         }
