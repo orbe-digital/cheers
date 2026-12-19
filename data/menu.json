@@ -1700,11 +1700,13 @@
             },
             {
               "name": "Ceremony Ruby  ( DOSE) ",
-              "price": "19,90"
+              "price": "19,90",
+              "desc": "DOSE"
             },
             {
               "name": "Ceremony Tawny  (DOSE)",
-              "price": "19,90"
+              "price": "19,90",
+              "desc": "DOSE"
             },
             {
               "price": "89,90",
@@ -1712,6 +1714,34 @@
             },
             {
               "name": "Tarapaca Cabernet Suavignon",
+              "price": "129,90"
+            },
+            {
+              "price": "125,90",
+              "name": "Tarapaca Pinot Noir"
+            },
+            {
+              "name": "Santa Helene Merlot",
+              "price": "79,90"
+            },
+            {
+              "price": "139,90",
+              "name": "Casillero Del Diablo Merlot"
+            },
+            {
+              "name": "Casillero Del Diablo Chardonnay",
+              "price": "139,90"
+            },
+            {
+              "name": "Trapiche Chardonnay",
+              "price": "129,90"
+            },
+            {
+              "name": "Trapiche Malbec",
+              "price": "129,90"
+            },
+            {
+              "name": "Trapiche Cabernet Suavignon",
               "price": "129,90"
             }
           ]
