@@ -1689,6 +1689,22 @@
             {
               "price": "89,90",
               "name": "Benjamin Cabernet Suavignon"
+            },
+            {
+              "name": "Ceremony Ruby",
+              "price": "149,90"
+            },
+            {
+              "price": "149,90",
+              "name": "Ceremony Tawny"
+            },
+            {
+              "name": "Ceremony Ruby  ( DOSE) ",
+              "price": "19,90"
+            },
+            {
+              "name": "Ceremony Tawny  (DOSE)",
+              "price": "19,90"
             }
           ]
         }
