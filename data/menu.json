@@ -1092,6 +1092,11 @@
               "name": "Negroni",
               "price": "36,90",
               "desc": "Gin, campari e martini rosso."
+            },
+            {
+              "name": "Brisa Natalina",
+              "price": "29,90",
+              "desc": "Vinho Verde Casal Garci, Sprit, uva verde, hortelã e sumo de limão."
             }
           ]
         }
